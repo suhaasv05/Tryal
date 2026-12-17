@@ -30,7 +30,7 @@ The statistics are calculated by tested code. AI only explains the results in pl
 
 ## Status
 
-Early development. The first goal is a demo for Android, built with Expo and React Native, that runs on mock data. The technical spec is in [`docs/DEMO_SPEC.pdf`](agent_info/Technical Document.pdf).
+Early development. The first goal is a demo for Android, built with Expo and React Native, that runs on mock data. The technical spec is in agent_info/Technical Document.pdf
 
 ```bash
 npm install
